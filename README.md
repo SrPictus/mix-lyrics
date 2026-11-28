@@ -4,6 +4,8 @@ A Spicetify extension for Spotify's mixed playlists. During a transition, [Spicy
 
 This is for playlists mixed in Spotify's transition editor, not for crossfade.
 
+⭐ If you like Mix Lyrics, a star on GitHub helps a lot: it's how other people find it.
+
 <img src="https://raw.githubusercontent.com/SrPictus/mix-lyrics/main/preview.png" alt="Illustration of two songs' lyrics side by side during a mix" width="480">
 
 ## Features
